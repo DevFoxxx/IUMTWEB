@@ -1,0 +1,117 @@
+* {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#navbar {
+    background-color: black;
+    font-size: 18px;
+}
+
+#navbar a {
+    color: white;
+}
+
+#navbar a:hover {
+    color: white;
+    background-color: black;
+    text-shadow: 2px 2px 0px red, -1px -1px 0px blue;
+    animation: glitch 3s infinite alternate;
+}
+
+#navbar ul ul li a {
+    color: black;
+    text-align: center;
+}
+
+#searchText {
+    min-width: 300px;
+}
+
+#searchButton:hover {
+    color: white;
+    text-shadow: 2px 2px 0px red, -1px -1px 0px blue;
+    background-color: black;
+    border: 1px solid white;
+}
+
+#footer {
+    background-color: black;
+    color: white;
+    font-size: 18px;
+}
+
+#footerlink {
+    color: red;
+}
+
+#content {
+    margin-top: 50px;
+}
+
+#filmCard {
+    padding: 20px;
+    border-radius: 8px;
+    color: black;
+    font-weight: bold;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+#filmCard:hover {
+    box-shadow: 0px 4px 20px red, 0px 0px 25px blue;
+}
+
+#prevPage {
+    margin-right: 20px;
+}
+
+#nextPage {
+    margin-left: 20px;
+}
+
+#prevPage, #nextPage {
+    background-color: black;
+    color: white;
+    border: none;
+}
+
+#prevPage:hover, #nextPage:hover {
+    background-color: #333;
+}
+
+#currentPage {
+    background-color: white;
+    color: black;
+    border: 1px solid #ccc;
+    pointer-events: none;
+}
+
+#currentPage:disabled {
+    background-color: #f0f0f0;
+    color: #ccc;
+}
+
+.card{
+    display:flex;
+    flex-direction:column;
+    height:100%;
+}
+
+.card-text {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 4; /* Show only 4 lines */
+    -webkit-box-orient: vertical;
+}
+
+
+.card-img-top{
+    height:240px;       /* pick a value that looks good in your grid */
+    object-fit:cover;   /* zoom/crop to fill the area */
+}
+
+.card-body{
+    min-height: 265px;
+    flex:1 1 auto;      /* grabs remaining space, keeps footer flush */
+}
+
+

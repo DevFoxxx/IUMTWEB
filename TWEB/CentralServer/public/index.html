@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MovieVerse</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg" id="navbar">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="/">MovieVerse</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link route-data" href="/" data-route="home">Home</a></li>
+                <li class="nav-item"><a class="nav-link route-data" href="/movies" data-route="movies">Movies</a></li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Info</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="/actors">Actors</a></li>
+                        <li><a class="dropdown-item" href="/studios">Studios</a></li>
+                        <li><a class="dropdown-item" href="/oscar">Oscar</a></li>
+                    </ul>
+                </li>
+            </ul>
+
+            <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" id="searchText" />
+                <button class="btn btn-outline-light" type="submit">Search</button>
+            </form>
+        </div>
+    </div>
+</nav>
+
+<!-- Static page content -->
+<main class="container mb-5" id="content">
+    <!-- Insert your static HTML content here -->
+    <h1>Welcome to MovieVerse</h1>
+</main>
+
+<!-- Footer -->
+<footer class="pt-4" id="footer">
+    <div class="container">
+        <div class="row text-center text-md-start">
+            <div class="col-md-4 mb-4">
+                <h5 class="text-uppercase">Privacy Policy</h5>
+                <p>
+                    Rispettiamo la tua privacy. Maggiori dettagli
+                    nella <a href="/privacy-policy" class="text-white text-decoration-underline">Privacy Policy</a>.
+                </p>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <h5 class="text-uppercase">Termini e Condizioni</h5>
+                <p>
+                    Utilizzando MovieVerse, accetti i
+                    <a href="/terms-of-service" class="text-white text-decoration-underline">Termini e Condizioni</a>.
+                </p>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <h5 class="text-uppercase">Contatti</h5>
+                <p>
+                    Scrivici a
+                    <a href="mailto:support@movieverse.com" class="text-white text-decoration-underline">
+                        support@movieverse.com
+                    </a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="text-center py-3 bg-black">
+        © 2025 MovieVerse
+    </div>
+</footer>
+<script src="/javascripts/main.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.9.0/axios.min.js" integrity="sha512-FPlUpimug7gt7Hn7swE8N2pHw/+oQMq/+R/hH/2hZ43VOQ+Kjh25rQzuLyPz7aUWKlRpI7wXbY6+U3oFPGjPOA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
